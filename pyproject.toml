@@ -1,0 +1,22 @@
+[project]
+name = "deep-agent-harness"
+version = "0.1.0"
+description = "Add your description here"
+authors = [
+    { name = "yuhao", email = "yuhao03@kuaishou.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "deepagents>=0.7.35",
+    "langchain-deepseek>=1.1.1",
+    "langgraph-cli[inmem]>=0.4.43",
+    "python-dotenv>=1.2.4",
+    "tavily-python>=0.8.5",
+]
+
+[project.scripts]
+deep-agent-harness = "deep_agent_harness:main"
+
+[build-system]
+requires = ["uv_build>=0.13.5,<0.14.0"]
+build-backend = "uv_build"

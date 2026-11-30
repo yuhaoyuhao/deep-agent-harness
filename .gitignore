@@ -1,0 +1,10 @@
+.DS_Store
+.codeflicker/
+.idea/
+.env
+.env.*
+!.env.example
+.venv/
+.langgraph_api/
+__pycache__/
+*.py[cod]
